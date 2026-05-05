@@ -1152,12 +1152,12 @@ body {
 }
 
 .orbit-planet-glass[data-lifecycle='overdue'] {
-  filter: grayscale(0.85) brightness(0.72);
-  opacity: 0.78;
+  filter: grayscale(0.35) brightness(0.94);
+  opacity: 0.88;
   box-shadow:
-    0 0 0 1px rgba(148, 163, 184, 0.35),
-    0 0 8px rgba(15, 23, 42, 0.8),
-    inset 0 1px 0 rgba(248, 250, 252, 0.08);
+    0 0 0 1px rgba(148, 163, 184, 0.42),
+    0 0 10px rgba(71, 85, 105, 0.35),
+    inset 0 1px 0 rgba(248, 250, 252, 0.12);
 }
 
 @keyframes orbit-urgent-halo {

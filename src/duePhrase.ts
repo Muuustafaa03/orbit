@@ -7,7 +7,7 @@ export type TaskDeadlineVisuals = {
 
 /**
  * Deadline-only appearance for planets: no `task.status` in color logic.
- * >7d blue · 3–7d yellow · <3d (not overdue) red + shake · overdue slate gray.
+ * >7d blue · 3–7d yellow · <3d (not overdue) red + shake · overdue neutral gray (readable, low bloom).
  */
 export function getTaskDeadlineVisuals(
   task: { dueDate: string },
@@ -15,7 +15,7 @@ export function getTaskDeadlineVisuals(
 ): TaskDeadlineVisuals {
   const dayD = daysUntilDueCalendar(task.dueDate, now)
   if (dayD < 0)
-    return { color: '#0a0c10', isShaking: false }
+    return { color: '#94a3b8', isShaking: false }
   if (dayD > 7)
     return { color: '#00d4ff', isShaking: false }
   if (dayD >= 3)

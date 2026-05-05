@@ -53,10 +53,10 @@ const OrbitAudioContext = createContext<OrbitAudioContextValue | null>(null)
 
 export function OrbitAudioProvider({ children }: { children: ReactNode }) {
   const [musicVolume, setMusicVolumeState] = useState(() =>
-    readStoredVol(LS_MUSIC, 0.32),
+    readStoredVol(LS_MUSIC, 0.68),
   )
   const [sfxVolume, setSfxVolumeState] = useState(() =>
-    readStoredVol(LS_SFX, 0.55),
+    readStoredVol(LS_SFX, 0.68),
   )
   const [muteAll, setMuteAll] = useState(false)
 
@@ -79,6 +79,9 @@ export function OrbitAudioProvider({ children }: { children: ReactNode }) {
       gainsRef.current = createMasterGains(c.destination)
     applyBusGains()
     ensureGalaxyAmbientOnBus(gainsRef.current.music)
+    void resumeOrbitAudioContext().then(() => {
+      nudgeGalaxyAmbientPlayback()
+    })
   }, [applyBusGains])
 
   useEffect(() => {
