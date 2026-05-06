@@ -2,7 +2,7 @@
 A project-orbit task manager: each **project** is a sun, **tasks** are planets on radial workflow spokes—drag to change status, drop on the sun to complete, with a WebGL **React Three Fiber** constellation, bloom, and audio.
 
 🌐 **Repository:** [github.com/Muuustafaa03/orbit](https://github.com/Muuustafaa03/orbit)  
-🌐 **Live app:** *Add your Vercel URL after deploy*  
+🌐 **Live app:** [orbit-sigma-two.vercel.app](https://orbit-sigma-two.vercel.app/)  
 🧱 **Stack:** Vite + React + TypeScript + Three.js + `@react-three/fiber` + `@react-three/drei` + `@react-three/postprocessing` + Framer Motion
 
 ---
